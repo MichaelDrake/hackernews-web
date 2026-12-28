@@ -1,10 +1,10 @@
 {
-  "homepage": "https://michaeldrake.github.io/REPO",
+  "homepage": "https://michaeldrake.github.io/hackernews-web/",
   "name": "hackernews-web",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "scripts": {
+  "scripts": {  
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",

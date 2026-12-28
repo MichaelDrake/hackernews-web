@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/REPO/',
+  base: '/hackernews-web/',
   plugins: [react()],
   test: {
     environment: 'jsdom',
